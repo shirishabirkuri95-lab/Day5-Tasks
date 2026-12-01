@@ -1,0 +1,4 @@
+Total Records: 3
+Filtered Records: 2
+Filtered Data: [{'name': 'Shirisha', 'age': 22, 'city': 'KAKINADA', 'score': 85, 'status': 'Pass'}, {'name': 'Priya', 'age': 24, 'city': 'KAKINADA', 'score': 92, 'status': 'Pass'}]
+Audit: Data parsed from JSON/CSV, filtered score >= 60, transformed and saved successfully.
